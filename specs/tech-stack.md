@@ -8,7 +8,8 @@
 - ReportLab for reproducible synthetic PDF generation
 - Python standard-library `email` package for `.eml` parsing
 - SQLite through `sqlite3`
-- pandas and scikit-learn for reconciliation support and evaluation
+- A deterministic rule-based matcher and Python-based evaluation; pandas and scikit-learn are not used by the current prototype
+- LangChain Core for message and tool interfaces
 - LangGraph for the controlled agent workflow
 - pytest for automated tests
 - Streamlit for the reviewer interface
