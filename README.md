@@ -142,7 +142,7 @@ evaluation fixtures:
 ```text
 apps/reviewer-ui/       Streamlit reviewer interface
 data/synthetic/         Synthetic PDFs, emails, references, and evaluation cases
-docs/                   D1/D4 briefs and their reproducible generators
+docs/                   D1 architecture and D4 Responsible-AI PDFs
 Langgraph.md            Compiled LangGraph nodes, routing, and review lifecycle
 packages/smartpay_core/ Ingestion, matching, persistence, and workflow code
 specs/                  Case study, scope, roadmap, and technology notes

@@ -60,7 +60,7 @@ Status key: ✅ done, ⬜ not done.
 ## 6. Package the Submission — IN PROGRESS
 
 - ✅ Create the 12-slide D1 architecture presentation at `docs/D1-smartpay-architecture.pdf`; distinguish implemented MVP capabilities from future RAG and knowledge-graph extensions and explain why neither is required for the current prototype.
-- ✅ Create the 2-slide Responsible-AI brief at `docs/D4-responsible-ai-brief.pdf`, with a reproducible ReportLab generator and explicit prototype/production boundaries.
+- ✅ Create the 2-slide Responsible-AI brief at `docs/D4-responsible-ai-brief.pdf`, with explicit prototype/production boundaries.
 - ✅ Add a runnable README with setup, assumptions, and run instructions.
 - ✅ Add a dependency specification.
 - ✅ Add automated tests and a synthetic demo dataset.

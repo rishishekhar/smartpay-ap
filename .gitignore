@@ -9,5 +9,7 @@ __pycache__/
 !.env.example
 *.sqlite3*
 *.db
+docs/generate_d1_architecture.py
+docs/generate_d4_responsible_ai.py
 Thumbs.db
 .DS_Store
