@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1002",
+  "purchase_order": {
+    "purchase_order_id": "959b6ba7-a9cf-5020-92c0-74cd0fc32073",
+    "purchase_order_number": "PO-450022",
+    "supplier_id": "SUP-ACME-002",
+    "supplier_name": "Acme Components",
+    "currency": "USD",
+    "order_date": "2026-01-11",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Hex bolts",
+        "quantity": "12",
+        "unit_price": "4.25",
+        "line_total": "51.00"
+      },
+      {
+        "line_number": 2,
+        "description": "Flat washers",
+        "quantity": "30",
+        "unit_price": "0.75",
+        "line_total": "22.50"
+      },
+      {
+        "line_number": 3,
+        "description": "Lock nuts",
+        "quantity": "12",
+        "unit_price": "1.50",
+        "line_total": "18.00"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "aaeaa9de-628b-5eb3-9efa-dee6efa97c85",
+    "goods_receipt_number": "GRN-450022-01",
+    "purchase_order_number": "PO-450022",
+    "receipt_date": "2026-01-15",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "12"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "30"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "12"
+      }
+    ]
+  }
+}

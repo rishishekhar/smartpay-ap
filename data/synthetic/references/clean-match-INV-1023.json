@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1023",
+  "purchase_order": {
+    "purchase_order_id": "414a5740-bf12-5e21-ba9c-edbb1082ae35",
+    "purchase_order_number": "PO-550022",
+    "supplier_id": "SUP-GEN-005",
+    "supplier_name": "Generated Supplier 005",
+    "currency": "EUR",
+    "order_date": "2026-01-21",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Packaging material batch 1023-1",
+        "quantity": "24",
+        "unit_price": "7.10",
+        "line_total": "170.40"
+      },
+      {
+        "line_number": 2,
+        "description": "Machine components batch 1023-2",
+        "quantity": "5",
+        "unit_price": "7.21",
+        "line_total": "36.05"
+      },
+      {
+        "line_number": 3,
+        "description": "Industrial fasteners batch 1023-3",
+        "quantity": "10",
+        "unit_price": "7.32",
+        "line_total": "73.20"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "0e747e0a-a3e0-5eaf-9f2d-54acfc23e7b7",
+    "goods_receipt_number": "GRN-550022-01",
+    "purchase_order_number": "PO-550022",
+    "receipt_date": "2026-01-25",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "24"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "5"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "10"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1010",
+  "purchase_order": {
+    "purchase_order_id": "3c870e30-e399-55a5-8e8a-fec63dd24b8d",
+    "purchase_order_number": "PO-450030",
+    "supplier_id": "SUP-ACME-004",
+    "supplier_name": "Acme Tooling",
+    "currency": "USD",
+    "order_date": "2026-01-19",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Precision drill bit",
+        "quantity": "8",
+        "unit_price": "14.35",
+        "line_total": "114.80"
+      },
+      {
+        "line_number": 2,
+        "description": "Cutting oil",
+        "quantity": "2",
+        "unit_price": "21.50",
+        "line_total": "43.00"
+      },
+      {
+        "line_number": 3,
+        "description": "Measuring gauge",
+        "quantity": "1",
+        "unit_price": "38.75",
+        "line_total": "38.75"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "3eccdb19-75c1-54d9-97e9-b5600990b4fa",
+    "goods_receipt_number": "GRN-450030-01",
+    "purchase_order_number": "PO-450030",
+    "receipt_date": "2026-01-23",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "8"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "2"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "1"
+      }
+    ]
+  }
+}

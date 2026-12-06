@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1008",
+  "purchase_order": {
+    "purchase_order_id": "9c74545d-9d80-538f-a01a-b4be59c0563b",
+    "purchase_order_number": "PO-450028",
+    "supplier_id": "SUP-DELTA-001",
+    "supplier_name": "Delta Machine Works",
+    "currency": "USD",
+    "order_date": "2026-01-17",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Hydraulic seal kit",
+        "quantity": "6",
+        "unit_price": "19.90",
+        "line_total": "119.40"
+      },
+      {
+        "line_number": 2,
+        "description": "Filter elements",
+        "quantity": "4",
+        "unit_price": "12.75",
+        "line_total": "51.00"
+      },
+      {
+        "line_number": 3,
+        "description": "Hydraulic fluid",
+        "quantity": "2",
+        "unit_price": "38.50",
+        "line_total": "77.00"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "eefc33fe-e4ec-57d5-9512-d26967780be4",
+    "goods_receipt_number": "GRN-450028-01",
+    "purchase_order_number": "PO-450028",
+    "receipt_date": "2026-01-21",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "6"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "4"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "2"
+      }
+    ]
+  }
+}

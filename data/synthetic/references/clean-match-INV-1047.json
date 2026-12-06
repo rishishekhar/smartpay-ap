@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1047",
+  "purchase_order": {
+    "purchase_order_id": "41919337-7434-5002-a9b2-ad1c15b928ca",
+    "purchase_order_number": "PO-550046",
+    "supplier_id": "SUP-GEN-023",
+    "supplier_name": "Generated Supplier 023",
+    "currency": "EUR",
+    "order_date": "2026-02-14",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Electrical cable batch 1047-1",
+        "quantity": "24",
+        "unit_price": "6.18",
+        "line_total": "148.32"
+      },
+      {
+        "line_number": 2,
+        "description": "Packaging material batch 1047-2",
+        "quantity": "5",
+        "unit_price": "6.29",
+        "line_total": "31.45"
+      },
+      {
+        "line_number": 3,
+        "description": "Machine components batch 1047-3",
+        "quantity": "10",
+        "unit_price": "6.40",
+        "line_total": "64.00"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "f7fd0cf6-3f69-538f-9681-50ab708c148b",
+    "goods_receipt_number": "GRN-550046-01",
+    "purchase_order_number": "PO-550046",
+    "receipt_date": "2026-02-18",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "24"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "5"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "10"
+      }
+    ]
+  }
+}

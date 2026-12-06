@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1006",
+  "purchase_order": {
+    "purchase_order_id": "3cf39fac-89e9-512d-82a8-415c415fd77d",
+    "purchase_order_number": "PO-450026",
+    "supplier_id": "SUP-ACME-003",
+    "supplier_name": "Acme Packaging",
+    "currency": "USD",
+    "order_date": "2026-01-15",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Shipping cartons",
+        "quantity": "25",
+        "unit_price": "6.40",
+        "line_total": "160.00"
+      },
+      {
+        "line_number": 2,
+        "description": "Packing tape",
+        "quantity": "15",
+        "unit_price": "3.20",
+        "line_total": "48.00"
+      },
+      {
+        "line_number": 3,
+        "description": "Pallet wrap",
+        "quantity": "4",
+        "unit_price": "18.75",
+        "line_total": "75.00"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "915756d2-49c8-5412-a4a9-2267b0d6bc52",
+    "goods_receipt_number": "GRN-450026-01",
+    "purchase_order_number": "PO-450026",
+    "receipt_date": "2026-01-19",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "25"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "15"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "4"
+      }
+    ]
+  }
+}

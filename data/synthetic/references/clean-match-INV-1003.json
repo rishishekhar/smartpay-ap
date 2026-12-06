@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1003",
+  "purchase_order": {
+    "purchase_order_id": "12063092-49db-5756-8509-d2f92fd13b72",
+    "purchase_order_number": "PO-450023",
+    "supplier_id": "SUP-GLOB-001",
+    "supplier_name": "Global Fasteners Ltd",
+    "currency": "CAD",
+    "order_date": "2026-01-12",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Steel washers",
+        "quantity": "40",
+        "unit_price": "1.15",
+        "line_total": "46.00"
+      },
+      {
+        "line_number": 2,
+        "description": "Hex nuts",
+        "quantity": "20",
+        "unit_price": "0.85",
+        "line_total": "17.00"
+      },
+      {
+        "line_number": 3,
+        "description": "Mounting brackets",
+        "quantity": "2",
+        "unit_price": "15.50",
+        "line_total": "31.00"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "e438b2a2-5763-5d3a-9471-b1d5831652b4",
+    "goods_receipt_number": "GRN-450023-01",
+    "purchase_order_number": "PO-450023",
+    "receipt_date": "2026-01-16",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "40"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "20"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "2"
+      }
+    ]
+  }
+}

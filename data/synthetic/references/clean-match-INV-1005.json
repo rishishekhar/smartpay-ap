@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1005",
+  "purchase_order": {
+    "purchase_order_id": "0d719f72-c1ef-592e-a9de-fce3cf6f6d47",
+    "purchase_order_number": "PO-450025",
+    "supplier_id": "SUP-NORTH-001",
+    "supplier_name": "Northstar Industrial",
+    "currency": "USD",
+    "order_date": "2026-01-14",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Bearing assembly",
+        "quantity": "3",
+        "unit_price": "125.00",
+        "line_total": "375.00"
+      },
+      {
+        "line_number": 2,
+        "description": "Shaft coupling",
+        "quantity": "2",
+        "unit_price": "42.75",
+        "line_total": "85.50"
+      },
+      {
+        "line_number": 3,
+        "description": "Bearing grease",
+        "quantity": "4",
+        "unit_price": "9.25",
+        "line_total": "37.00"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "9e0e30e5-d199-5b93-8159-90c5916326a9",
+    "goods_receipt_number": "GRN-450025-01",
+    "purchase_order_number": "PO-450025",
+    "receipt_date": "2026-01-18",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "3"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "2"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "4"
+      }
+    ]
+  }
+}

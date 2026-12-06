@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1001",
+  "purchase_order": {
+    "purchase_order_id": "00000000-0000-4000-8000-000000450021",
+    "purchase_order_number": "PO-450021",
+    "supplier_id": "SUP-ACME-001",
+    "supplier_name": "Acme Industrial Supplies",
+    "currency": "USD",
+    "order_date": "2026-01-10",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Industrial fasteners",
+        "quantity": "5",
+        "unit_price": "50.00",
+        "line_total": "250.00"
+      },
+      {
+        "line_number": 2,
+        "description": "Steel washers",
+        "quantity": "20",
+        "unit_price": "1.25",
+        "line_total": "25.00"
+      },
+      {
+        "line_number": 3,
+        "description": "Safety gloves",
+        "quantity": "3",
+        "unit_price": "12.50",
+        "line_total": "37.50"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "00000000-0000-4000-8000-000000045021",
+    "goods_receipt_number": "GRN-450021-01",
+    "purchase_order_number": "PO-450021",
+    "receipt_date": "2026-01-14",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "5"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "20"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "3"
+      }
+    ]
+  }
+}

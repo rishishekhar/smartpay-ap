@@ -1,0 +1,30 @@
+From: ap@northstar-industrial.example
+To: invoices@smartpay.example
+Date: Sun, 25 Jan 2026 10:15:00 +0000
+Message-ID: <unsupported-invoice-attachment@northstar-industrial.example>
+Subject: Invoice document for PO-450031
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1614948715267647602=="
+
+--===============1614948715267647602==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello Accounts Payable,
+
+Please review the attached invoice document.
+
+Regards,
+Northstar Industrial
+
+This message and attachment are synthetic demo data.
+
+--===============1614948715267647602==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename="invoice-document.txt"
+MIME-Version: 1.0
+
+Synthetic invoice note: the PDF invoice is intentionally not included.
+
+--===============1614948715267647602==--

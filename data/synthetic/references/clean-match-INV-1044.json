@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1044",
+  "purchase_order": {
+    "purchase_order_id": "773affda-d6d1-5b48-b330-86ea14ad54de",
+    "purchase_order_number": "PO-550043",
+    "supplier_id": "SUP-GEN-002",
+    "supplier_name": "Generated Supplier 002",
+    "currency": "EUR",
+    "order_date": "2026-02-11",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Machine components batch 1044-1",
+        "quantity": "15",
+        "unit_price": "5.67",
+        "line_total": "85.05"
+      },
+      {
+        "line_number": 2,
+        "description": "Industrial fasteners batch 1044-2",
+        "quantity": "20",
+        "unit_price": "5.78",
+        "line_total": "115.60"
+      },
+      {
+        "line_number": 3,
+        "description": "Protective equipment batch 1044-3",
+        "quantity": "1",
+        "unit_price": "5.89",
+        "line_total": "5.89"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "bd8110cd-6daa-5f2d-8785-11cb3cd0556c",
+    "goods_receipt_number": "GRN-550043-01",
+    "purchase_order_number": "PO-550043",
+    "receipt_date": "2026-02-15",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "15"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "20"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "1"
+      }
+    ]
+  }
+}

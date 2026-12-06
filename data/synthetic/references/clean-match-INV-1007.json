@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1007",
+  "purchase_order": {
+    "purchase_order_id": "6d813257-d32c-5cde-a324-91acaa3db4eb",
+    "purchase_order_number": "PO-450027",
+    "supplier_id": "SUP-ORBIT-001",
+    "supplier_name": "Orbit Electrical Supply",
+    "currency": "GBP",
+    "order_date": "2026-01-16",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Copper wire spool",
+        "quantity": "4",
+        "unit_price": "32.75",
+        "line_total": "131.00"
+      },
+      {
+        "line_number": 2,
+        "description": "Electrical connectors",
+        "quantity": "10",
+        "unit_price": "4.80",
+        "line_total": "48.00"
+      },
+      {
+        "line_number": 3,
+        "description": "Junction boxes",
+        "quantity": "3",
+        "unit_price": "12.40",
+        "line_total": "37.20"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "029c3c6e-a3c6-5616-bdfe-1fdbe6dca34b",
+    "goods_receipt_number": "GRN-450027-01",
+    "purchase_order_number": "PO-450027",
+    "receipt_date": "2026-01-20",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "4"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "10"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "3"
+      }
+    ]
+  }
+}

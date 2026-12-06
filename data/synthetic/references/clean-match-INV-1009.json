@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1009",
+  "purchase_order": {
+    "purchase_order_id": "4ff3007e-fac8-5c76-9f5e-f2277fd5a953",
+    "purchase_order_number": "PO-450029",
+    "supplier_id": "SUP-PACIFIC-001",
+    "supplier_name": "Pacific Safety Products",
+    "currency": "AUD",
+    "order_date": "2026-01-18",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Protective eyewear",
+        "quantity": "15",
+        "unit_price": "11.20",
+        "line_total": "168.00"
+      },
+      {
+        "line_number": 2,
+        "description": "Ear protection",
+        "quantity": "10",
+        "unit_price": "7.45",
+        "line_total": "74.50"
+      },
+      {
+        "line_number": 3,
+        "description": "Face shields",
+        "quantity": "4",
+        "unit_price": "16.25",
+        "line_total": "65.00"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "1370360c-b0f8-5943-9b1f-fcbd05f275b8",
+    "goods_receipt_number": "GRN-450029-01",
+    "purchase_order_number": "PO-450029",
+    "receipt_date": "2026-01-22",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "15"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "10"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "4"
+      }
+    ]
+  }
+}

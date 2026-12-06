@@ -1,0 +1,1620 @@
+{
+  "schema_version": 1,
+  "description": "100 deterministic synthetic invoice cases, each with a distinct invoice PDF, PO, and GRN reference. Half are clean and half contain one controlled reconciliation exception.",
+  "cases": [
+    {
+      "case_id": "clean-match-INV-1001",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1001.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1001.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1002",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1002.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1002.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1003",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1003.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1003.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1004",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1004.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1004.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1005",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1005.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1005.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1006",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1006.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1006.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1007",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1007.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1007.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1008",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1008.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1008.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1009",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1009.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1009.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1010",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1010.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1010.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1011",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1011.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1011.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1012",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1012.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1012.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1013",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1013.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1013.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1014",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1014.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1014.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1015",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1015.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1015.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1016",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1016.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1016.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1017",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1017.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1017.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1018",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1018.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1018.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1019",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1019.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1019.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1020",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1020.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1020.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1021",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1021.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1021.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1022",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1022.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1022.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1023",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1023.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1023.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1024",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1024.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1024.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1025",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1025.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1025.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1026",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1026.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1026.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1027",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1027.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1027.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1028",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1028.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1028.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1029",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1029.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1029.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1030",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1030.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1030.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1031",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1031.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1031.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1032",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1032.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1032.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1033",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1033.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1033.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1034",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1034.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1034.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1035",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1035.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1035.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1036",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1036.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1036.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1037",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1037.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1037.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1038",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1038.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1038.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1039",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1039.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1039.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1040",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1040.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1040.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1041",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1041.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1041.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1042",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1042.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1042.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1043",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1043.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1043.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1044",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1044.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1044.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1045",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1045.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1045.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1046",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1046.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1046.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1047",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1047.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1047.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1048",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1048.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1048.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1049",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1049.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1049.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "clean-match-INV-1050",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1050.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1050.json",
+      "exception_type": "none",
+      "expected_status": "matched",
+      "expected_failed_checks": [],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "price-mismatch-INV-1051",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1051.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1051.json",
+      "exception_type": "price_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "line_prices_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "line_updates": [
+          {
+            "line_number": 2,
+            "unit_price": "6.98"
+          }
+        ]
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "quantity-over-received-INV-1052",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1052.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1052.json",
+      "exception_type": "quantity_over_received",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "received_quantities_sufficient"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "line_updates": [
+          {
+            "purchase_order_line_number": 3,
+            "received_quantity": "0"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "missing-po-INV-1053",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1053.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1053.json",
+      "exception_type": "missing_po",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_found"
+      ],
+      "purchase_order": {
+        "present": false
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "missing-grn-INV-1054",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1054.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1054.json",
+      "exception_type": "missing_grn",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_found"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": false
+      }
+    },
+    {
+      "case_id": "supplier-mismatch-INV-1055",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1055.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1055.json",
+      "exception_type": "supplier_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "supplier_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "supplier_id": "SUP-OTHER-1055"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "currency-mismatch-INV-1056",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1056.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1056.json",
+      "exception_type": "currency_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "currency_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "currency": "USD"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "purchase-order-reference-mismatch-INV-1057",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1057.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1057.json",
+      "exception_type": "purchase_order_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_reference"
+      ],
+      "purchase_order": {
+        "present": true,
+        "purchase_order_number": "PO-550056-ALT"
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550056-ALT"
+      }
+    },
+    {
+      "case_id": "goods-receipt-reference-mismatch-INV-1058",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1058.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1058.json",
+      "exception_type": "goods_receipt_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_reference"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550057-ALT"
+      }
+    },
+    {
+      "case_id": "price-mismatch-INV-1059",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1059.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1059.json",
+      "exception_type": "price_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "line_prices_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "line_updates": [
+          {
+            "line_number": 1,
+            "unit_price": "8.23"
+          }
+        ]
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "quantity-over-received-INV-1060",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1060.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1060.json",
+      "exception_type": "quantity_over_received",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "received_quantities_sufficient"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "line_updates": [
+          {
+            "purchase_order_line_number": 2,
+            "received_quantity": "19"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "missing-po-INV-1061",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1061.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1061.json",
+      "exception_type": "missing_po",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_found"
+      ],
+      "purchase_order": {
+        "present": false
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "missing-grn-INV-1062",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1062.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1062.json",
+      "exception_type": "missing_grn",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_found"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": false
+      }
+    },
+    {
+      "case_id": "supplier-mismatch-INV-1063",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1063.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1063.json",
+      "exception_type": "supplier_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "supplier_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "supplier_id": "SUP-OTHER-1063"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "currency-mismatch-INV-1064",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1064.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1064.json",
+      "exception_type": "currency_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "currency_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "currency": "EUR"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "purchase-order-reference-mismatch-INV-1065",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1065.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1065.json",
+      "exception_type": "purchase_order_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_reference"
+      ],
+      "purchase_order": {
+        "present": true,
+        "purchase_order_number": "PO-550064-ALT"
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550064-ALT"
+      }
+    },
+    {
+      "case_id": "goods-receipt-reference-mismatch-INV-1066",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1066.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1066.json",
+      "exception_type": "goods_receipt_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_reference"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550065-ALT"
+      }
+    },
+    {
+      "case_id": "price-mismatch-INV-1067",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1067.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1067.json",
+      "exception_type": "price_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "line_prices_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "line_updates": [
+          {
+            "line_number": 3,
+            "unit_price": "4.81"
+          }
+        ]
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "quantity-over-received-INV-1068",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1068.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1068.json",
+      "exception_type": "quantity_over_received",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "received_quantities_sufficient"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "line_updates": [
+          {
+            "purchase_order_line_number": 1,
+            "received_quantity": "14"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "missing-po-INV-1069",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1069.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1069.json",
+      "exception_type": "missing_po",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_found"
+      ],
+      "purchase_order": {
+        "present": false
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "missing-grn-INV-1070",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1070.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1070.json",
+      "exception_type": "missing_grn",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_found"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": false
+      }
+    },
+    {
+      "case_id": "supplier-mismatch-INV-1071",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1071.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1071.json",
+      "exception_type": "supplier_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "supplier_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "supplier_id": "SUP-OTHER-1071"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "currency-mismatch-INV-1072",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1072.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1072.json",
+      "exception_type": "currency_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "currency_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "currency": "EUR"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "purchase-order-reference-mismatch-INV-1073",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1073.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1073.json",
+      "exception_type": "purchase_order_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_reference"
+      ],
+      "purchase_order": {
+        "present": true,
+        "purchase_order_number": "PO-550072-ALT"
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550072-ALT"
+      }
+    },
+    {
+      "case_id": "goods-receipt-reference-mismatch-INV-1074",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1074.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1074.json",
+      "exception_type": "goods_receipt_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_reference"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550073-ALT"
+      }
+    },
+    {
+      "case_id": "price-mismatch-INV-1075",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1075.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1075.json",
+      "exception_type": "price_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "line_prices_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "line_updates": [
+          {
+            "line_number": 2,
+            "unit_price": "6.06"
+          }
+        ]
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "quantity-over-received-INV-1076",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1076.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1076.json",
+      "exception_type": "quantity_over_received",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "received_quantities_sufficient"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "line_updates": [
+          {
+            "purchase_order_line_number": 3,
+            "received_quantity": "0"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "missing-po-INV-1077",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1077.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1077.json",
+      "exception_type": "missing_po",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_found"
+      ],
+      "purchase_order": {
+        "present": false
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "missing-grn-INV-1078",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1078.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1078.json",
+      "exception_type": "missing_grn",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_found"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": false
+      }
+    },
+    {
+      "case_id": "supplier-mismatch-INV-1079",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1079.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1079.json",
+      "exception_type": "supplier_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "supplier_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "supplier_id": "SUP-OTHER-1079"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "currency-mismatch-INV-1080",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1080.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1080.json",
+      "exception_type": "currency_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "currency_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "currency": "USD"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "purchase-order-reference-mismatch-INV-1081",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1081.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1081.json",
+      "exception_type": "purchase_order_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_reference"
+      ],
+      "purchase_order": {
+        "present": true,
+        "purchase_order_number": "PO-550080-ALT"
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550080-ALT"
+      }
+    },
+    {
+      "case_id": "goods-receipt-reference-mismatch-INV-1082",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1082.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1082.json",
+      "exception_type": "goods_receipt_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_reference"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550081-ALT"
+      }
+    },
+    {
+      "case_id": "price-mismatch-INV-1083",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1083.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1083.json",
+      "exception_type": "price_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "line_prices_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "line_updates": [
+          {
+            "line_number": 1,
+            "unit_price": "7.31"
+          }
+        ]
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "quantity-over-received-INV-1084",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1084.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1084.json",
+      "exception_type": "quantity_over_received",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "received_quantities_sufficient"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "line_updates": [
+          {
+            "purchase_order_line_number": 2,
+            "received_quantity": "19"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "missing-po-INV-1085",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1085.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1085.json",
+      "exception_type": "missing_po",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_found"
+      ],
+      "purchase_order": {
+        "present": false
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "missing-grn-INV-1086",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1086.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1086.json",
+      "exception_type": "missing_grn",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_found"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": false
+      }
+    },
+    {
+      "case_id": "supplier-mismatch-INV-1087",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1087.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1087.json",
+      "exception_type": "supplier_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "supplier_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "supplier_id": "SUP-OTHER-1087"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "currency-mismatch-INV-1088",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1088.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1088.json",
+      "exception_type": "currency_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "currency_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "currency": "EUR"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "purchase-order-reference-mismatch-INV-1089",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1089.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1089.json",
+      "exception_type": "purchase_order_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_reference"
+      ],
+      "purchase_order": {
+        "present": true,
+        "purchase_order_number": "PO-550088-ALT"
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550088-ALT"
+      }
+    },
+    {
+      "case_id": "goods-receipt-reference-mismatch-INV-1090",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1090.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1090.json",
+      "exception_type": "goods_receipt_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_reference"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550089-ALT"
+      }
+    },
+    {
+      "case_id": "price-mismatch-INV-1091",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1091.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1091.json",
+      "exception_type": "price_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "line_prices_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "line_updates": [
+          {
+            "line_number": 3,
+            "unit_price": "3.89"
+          }
+        ]
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "quantity-over-received-INV-1092",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1092.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1092.json",
+      "exception_type": "quantity_over_received",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "received_quantities_sufficient"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "line_updates": [
+          {
+            "purchase_order_line_number": 1,
+            "received_quantity": "14"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "missing-po-INV-1093",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1093.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1093.json",
+      "exception_type": "missing_po",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_found"
+      ],
+      "purchase_order": {
+        "present": false
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "missing-grn-INV-1094",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1094.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1094.json",
+      "exception_type": "missing_grn",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_found"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": false
+      }
+    },
+    {
+      "case_id": "supplier-mismatch-INV-1095",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1095.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1095.json",
+      "exception_type": "supplier_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "supplier_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "supplier_id": "SUP-OTHER-1095"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "currency-mismatch-INV-1096",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1096.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1096.json",
+      "exception_type": "currency_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "currency_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "currency": "EUR"
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "purchase-order-reference-mismatch-INV-1097",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1097.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1097.json",
+      "exception_type": "purchase_order_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "purchase_order_reference"
+      ],
+      "purchase_order": {
+        "present": true,
+        "purchase_order_number": "PO-550096-ALT"
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550096-ALT"
+      }
+    },
+    {
+      "case_id": "goods-receipt-reference-mismatch-INV-1098",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1098.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1098.json",
+      "exception_type": "goods_receipt_reference_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "goods_receipt_reference"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "purchase_order_number": "PO-550097-ALT"
+      }
+    },
+    {
+      "case_id": "price-mismatch-INV-1099",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1099.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1099.json",
+      "exception_type": "price_mismatch",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "line_prices_match"
+      ],
+      "purchase_order": {
+        "present": true,
+        "line_updates": [
+          {
+            "line_number": 2,
+            "unit_price": "5.14"
+          }
+        ]
+      },
+      "goods_receipt": {
+        "present": true
+      }
+    },
+    {
+      "case_id": "quantity-over-received-INV-1100",
+      "invoice_file": "data/synthetic/invoices/invoice-INV-1100.pdf",
+      "reference_file": "data/synthetic/references/clean-match-INV-1100.json",
+      "exception_type": "quantity_over_received",
+      "expected_status": "needs_review",
+      "expected_failed_checks": [
+        "received_quantities_sufficient"
+      ],
+      "purchase_order": {
+        "present": true
+      },
+      "goods_receipt": {
+        "present": true,
+        "line_updates": [
+          {
+            "purchase_order_line_number": 3,
+            "received_quantity": "0"
+          }
+        ]
+      }
+    }
+  ]
+}

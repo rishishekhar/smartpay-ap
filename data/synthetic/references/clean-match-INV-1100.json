@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1100",
+  "purchase_order": {
+    "purchase_order_id": "26f35a1d-bb36-5984-aa09-ebae65e7b1ae",
+    "purchase_order_number": "PO-550099",
+    "supplier_id": "SUP-GEN-019",
+    "supplier_name": "Generated Supplier 019",
+    "currency": "USD",
+    "order_date": "2026-04-08",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Industrial fasteners batch 1100-1",
+        "quantity": "15",
+        "unit_price": "5.19",
+        "line_total": "77.85"
+      },
+      {
+        "line_number": 2,
+        "description": "Protective equipment batch 1100-2",
+        "quantity": "20",
+        "unit_price": "5.30",
+        "line_total": "106.00"
+      },
+      {
+        "line_number": 3,
+        "description": "Electrical cable batch 1100-3",
+        "quantity": "1",
+        "unit_price": "5.41",
+        "line_total": "5.41"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "e2f28265-f500-5d08-ab0c-04cee1855fef",
+    "goods_receipt_number": "GRN-550099-01",
+    "purchase_order_number": "PO-550099",
+    "receipt_date": "2026-04-12",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "15"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "20"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "1"
+      }
+    ]
+  }
+}

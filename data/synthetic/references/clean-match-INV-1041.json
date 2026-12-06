@@ -1,0 +1,54 @@
+{
+  "case_id": "clean-match-INV-1041",
+  "purchase_order": {
+    "purchase_order_id": "2b9729c0-bb19-5b99-a717-09b2d88e1faa",
+    "purchase_order_number": "PO-550040",
+    "supplier_id": "SUP-GEN-006",
+    "supplier_name": "Generated Supplier 006",
+    "currency": "EUR",
+    "order_date": "2026-02-08",
+    "lines": [
+      {
+        "line_number": 1,
+        "description": "Protective equipment batch 1041-1",
+        "quantity": "6",
+        "unit_price": "5.16",
+        "line_total": "30.96"
+      },
+      {
+        "line_number": 2,
+        "description": "Electrical cable batch 1041-2",
+        "quantity": "11",
+        "unit_price": "5.27",
+        "line_total": "57.97"
+      },
+      {
+        "line_number": 3,
+        "description": "Packaging material batch 1041-3",
+        "quantity": "16",
+        "unit_price": "5.38",
+        "line_total": "86.08"
+      }
+    ]
+  },
+  "goods_receipt": {
+    "goods_receipt_id": "2890af0c-09bc-5bac-b1e2-7eb3d47cd3c8",
+    "goods_receipt_number": "GRN-550040-01",
+    "purchase_order_number": "PO-550040",
+    "receipt_date": "2026-02-12",
+    "lines": [
+      {
+        "purchase_order_line_number": 1,
+        "received_quantity": "6"
+      },
+      {
+        "purchase_order_line_number": 2,
+        "received_quantity": "11"
+      },
+      {
+        "purchase_order_line_number": 3,
+        "received_quantity": "16"
+      }
+    ]
+  }
+}
