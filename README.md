@@ -142,7 +142,7 @@ evaluation fixtures:
 ```text
 apps/reviewer-ui/       Streamlit reviewer interface
 data/synthetic/         Synthetic PDFs, emails, references, and evaluation cases
-docs/                   D1 architecture deck and its generator
+docs/                   D1/D4 briefs and their reproducible generators
 Langgraph.md            Compiled LangGraph nodes, routing, and review lifecycle
 packages/smartpay_core/ Ingestion, matching, persistence, and workflow code
 specs/                  Case study, scope, roadmap, and technology notes
@@ -151,6 +151,6 @@ requirements.txt        Python dependencies
 ```
 
 See the [use-case and scope notes](specs/usecase.md), [technology
-rationale](specs/tech-stack.md), [compiled LangGraph walkthrough](Langgraph.md),
-and [D1 architecture deck](docs/D1-smartpay-architecture.pdf) for additional
-context.
+rationale](specs/tech-stack.md), and [compiled LangGraph walkthrough](Langgraph.md).
+The case-study decks are [D1 Architecture](docs/D1-smartpay-architecture.pdf)
+and [D4 Responsible AI](docs/D4-responsible-ai-brief.pdf).
