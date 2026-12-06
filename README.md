@@ -94,7 +94,21 @@ Run the automated test suite:
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-Print reconciliation evaluation metrics:
+### D2 reconciliation script
+
+Run the D2 entry point from the repository root:
+
+```powershell
+.\.venv\Scripts\python.exe D2_reconciliation_evaluation.py
+```
+
+It loads the labeled PDF/reference cases from `data/synthetic`, applies the
+shared deterministic matcher, and prints JSON with a confusion matrix and
+precision/recall for `matched` and `needs_review`. This is a rule-based
+prototype, not a trained model; the dataset is synthetic and the results are
+not production-accuracy evidence.
+
+The underlying evaluation module can also be run directly:
 
 ```powershell
 .\.venv\Scripts\python.exe -m packages.smartpay_core.reconciliation.evaluation.evaluator

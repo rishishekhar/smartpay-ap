@@ -29,6 +29,7 @@ Status key: ✅ done, ⬜ not done.
 - ✅ Generate 100 deterministic labeled cases, each with a distinct invoice PDF, PO, and GRN.
 - ✅ Include price, quantity, missing PO/GRN, supplier, currency, and reference mismatches.
 - ✅ Calculate and report per-status precision and recall on the 100-case synthetic set.
+- ✅ Add the D2 runnable entry point `D2_reconciliation_evaluation.py` using the shared deterministic matcher.
 - ✅ Add 100 distinct invoice records and 25 additional generated supplier identities.
 - ✅ Add hand-authored regression cases for 1-, 2-, and 5-line invoices, fractional quantities, partial receipts across multiple GRNs, supplier/currency mismatches, and receipt-reference errors.
 - ⬜ Validate on anonymized real invoices or independently adjudicated data before interpreting metrics beyond synthetic regression coverage.
