@@ -1,3 +1,5 @@
+"""Extract and validate invoice fields from supported text-based PDFs."""
+
 import re
 from datetime import date
 from decimal import Decimal, InvalidOperation

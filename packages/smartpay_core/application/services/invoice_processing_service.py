@@ -1,3 +1,5 @@
+"""Coordinate invoice parsing, persistence, and optional reference lookup."""
+
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol

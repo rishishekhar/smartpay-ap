@@ -1,3 +1,5 @@
+"""Run idempotent daily invoice workflows and persist their outcomes."""
+
 import json
 import os
 from dataclasses import dataclass
@@ -183,6 +185,7 @@ def process_daily_inbox(
             ingestion = process_invoice_source(source_path, invoice_repository)
             invoice = ingestion.ingestion_result.invoice
             if invoice is not None:
+                # Check duplicates before the workflow can create payment actions.
                 duplicate_path = invoice_repository.get_duplicate_invoice_source(
                     invoice.invoice_number,
                     invoice.supplier_id,

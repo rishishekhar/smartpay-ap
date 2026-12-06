@@ -1,3 +1,5 @@
+"""Parse invoice emails and extract supported PDF attachments."""
+
 from dataclasses import dataclass
 from email import policy
 from email.parser import BytesParser

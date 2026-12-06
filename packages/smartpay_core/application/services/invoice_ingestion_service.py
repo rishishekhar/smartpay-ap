@@ -1,3 +1,5 @@
+"""Parse and validate a PDF or email invoice source into domain models."""
+
 from dataclasses import dataclass
 from pathlib import Path
 

@@ -1,3 +1,5 @@
+"""Compile the controlled invoice-matching and human-review graph."""
+
 import json
 from enum import Enum
 from pathlib import Path
@@ -216,6 +218,7 @@ def build_invoice_workflow(
         tool_arguments = tool_call.get("args")
         if not isinstance(tool_arguments, dict):
             raise ValueError("The reconciliation tool call has invalid arguments.")
+        # Use the graph's invoice, not model-supplied data, as the tool input.
         tool_response = reconciliation_tool.invoke(
             {
                 **tool_call,

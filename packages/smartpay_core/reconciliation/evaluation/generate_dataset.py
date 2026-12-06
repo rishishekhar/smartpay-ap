@@ -1,3 +1,5 @@
+"""Generate reproducible synthetic invoices and controlled mismatch cases."""
+
 import json
 from datetime import date, timedelta
 from decimal import Decimal

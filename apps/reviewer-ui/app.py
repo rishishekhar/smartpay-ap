@@ -1,3 +1,5 @@
+"""Streamlit invoice-review queue for workflow outcomes and human decisions."""
+
 import os
 from html import escape
 from pathlib import Path

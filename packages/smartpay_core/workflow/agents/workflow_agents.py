@@ -1,3 +1,5 @@
+"""Bundle specialist workflow agents and provide their mock/Ollama factories."""
+
 from dataclasses import dataclass
 
 from packages.smartpay_core.workflow.agents.dispute_drafting_agent import (

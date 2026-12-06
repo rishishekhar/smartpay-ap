@@ -1,3 +1,5 @@
+"""Statuses, checks, and results produced by invoice reconciliation."""
+
 from enum import Enum
 from uuid import UUID
 

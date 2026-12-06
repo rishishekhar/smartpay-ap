@@ -1,3 +1,5 @@
+"""Validated data model for a vendor dispute-email draft."""
+
 from typing import Literal
 from uuid import UUID
 

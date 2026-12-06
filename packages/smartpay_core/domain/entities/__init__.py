@@ -1,3 +1,5 @@
+"""Public exports for SmartPay AP invoice and reconciliation domain models."""
+
 from .goods_receipt import GoodsReceipt, GoodsReceiptLine
 from .invoice import Invoice, InvoiceLine
 from .purchase_order import PurchaseOrder, PurchaseOrderLine

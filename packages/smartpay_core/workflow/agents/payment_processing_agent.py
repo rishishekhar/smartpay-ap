@@ -1,3 +1,5 @@
+"""Define payment processing with a simulation-only implementation."""
+
 from datetime import datetime, timezone
 from typing import Protocol
 from uuid import uuid4

@@ -1,3 +1,5 @@
+"""Create configured Ollama chat models for workflow agents."""
+
 import os
 
 from langchain_ollama import ChatOllama

@@ -1,3 +1,5 @@
+"""Bind reconciliation tools to Ollama or deterministic mock agents."""
+
 from typing import Protocol, Sequence
 
 from langchain_core.messages import AIMessage

@@ -1,3 +1,5 @@
+"""Evaluate the deterministic matcher against labeled synthetic cases."""
+
 import json
 from collections.abc import Sequence
 from dataclasses import asdict, dataclass, replace
@@ -167,6 +169,7 @@ def evaluate_reconciliation_cases(
             case["purchase_order"],
             "line_number",
         )
+        # Overlay controlled case faults on otherwise clean reference templates.
         goods_receipt = apply_reference_overrides(
             base_goods_receipt,
             case["goods_receipt"],

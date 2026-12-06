@@ -1,3 +1,5 @@
+"""Validated models for invoices and invoice line items."""
+
 from datetime import date
 from decimal import Decimal
 from uuid import UUID

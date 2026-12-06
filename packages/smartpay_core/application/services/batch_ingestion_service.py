@@ -1,3 +1,5 @@
+"""Process invoice files from an inbox through the ingestion service."""
+
 from pathlib import Path
 
 from packages.smartpay_core.application.services.invoice_processing_service import (

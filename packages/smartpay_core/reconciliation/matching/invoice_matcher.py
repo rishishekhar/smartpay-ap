@@ -1,3 +1,5 @@
+"""Reconcile invoice fields against purchase orders and goods receipts."""
+
 from collections.abc import Sequence
 from decimal import Decimal
 from uuid import uuid4
@@ -185,6 +187,7 @@ def reconcile_invoice(
             )
         else:
             received_quantities: dict[int, Decimal] = {}
+            # A PO line can be received across several GRNs; compare the total.
             for goods_receipt in normalized_goods_receipts:
                 for line in goods_receipt.lines:
                     line_number = line.purchase_order_line_number

@@ -1,3 +1,5 @@
+"""Plan allowed invoice-workflow steps with Ollama or a mock planner."""
+
 import json
 from typing import Literal, Protocol
 

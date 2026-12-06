@@ -1,3 +1,5 @@
+"""Create vendor dispute drafts with Ollama or deterministic mock agents."""
+
 import json
 from typing import Protocol
 

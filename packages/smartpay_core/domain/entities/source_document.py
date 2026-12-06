@@ -1,3 +1,5 @@
+"""Source-document identity, type, and ingestion lifecycle models."""
+
 from enum import Enum
 from pathlib import Path
 from uuid import UUID

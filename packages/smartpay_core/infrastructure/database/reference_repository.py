@@ -1,3 +1,5 @@
+"""SQLite persistence for purchase-order and goods-receipt reference data."""
+
 import sqlite3
 from datetime import date
 from decimal import Decimal

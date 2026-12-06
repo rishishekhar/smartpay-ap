@@ -1,3 +1,5 @@
+"""Draft payment notifications with Ollama or deterministic mock agents."""
+
 import json
 from typing import Literal, Protocol
 
